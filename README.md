@@ -1,3 +1,2 @@
 # Andrzejki
-W tym roku Andrzejki wypadają w nocy z piątku na niedzielę.
-
+Andrzejki obchodzimy w nocy z 29 na 30 listopada.
