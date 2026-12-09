@@ -1,3 +1,2 @@
-# Andrzejki
-W tym roku Andrzejki wypadają w nocy z piątku na niedzielę.
+W 2026  roku Andrzejki wypadają w nocy z piątku na niedzielę.
 
